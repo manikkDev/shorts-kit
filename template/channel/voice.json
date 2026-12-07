@@ -1,0 +1,15 @@
+{
+  "_doc": "Read by tools/el_tts.py. voice_id is not a secret but stays out of the kit; the API key never goes here (env ELEVENLABS_API_KEY / Keychain). Values from house-numbers.md (Voice).",
+  "provider": "elevenlabs",
+  "voice_id": "",
+  "voice_name": "",
+  "model": "eleven_v4",
+  "settings": {
+    "stability": 0.45,
+    "similarity": 0.8
+  },
+  "output_format": "mp3_44100_192",
+  "language_code": "en",
+  "takes_per_call": 1,
+  "pronunciation_dictionaries": []
+}

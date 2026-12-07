@@ -1,0 +1,32 @@
+# Remotion
+remotion/node_modules/
+remotion/out/
+remotion/build/
+remotion/build2/
+remotion/.remotion/
+node_modules/
+out/
+
+# Renders, voice takes and big media (originals stay on this machine; posted copies live in the hosting repo)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+videos/*/export/
+videos/*/voice/takes/
+videos/*/review/frames/
+
+# Link into the kit (kit.py link makes it on each machine)
+.claude/agents
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets never live here
+.env
+.env.*

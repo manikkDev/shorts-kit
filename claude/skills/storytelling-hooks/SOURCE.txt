@@ -1,0 +1,1 @@
+Source: https://github.com/yaxeen/storytelling-skills/tree/main/skills/storytelling-hooks (MIT). Copied by hand 2026-12-05 after review; installer not run.

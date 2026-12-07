@@ -1,0 +1,1085 @@
+{
+ "_doc": "Raw inventory of the Windows video PC for shorts-kit, taken 2026-12-07. Names and versions only: no key, token, header or id values.",
+ "machine": {
+  "os": "Windows 11 Pro 10.0.26300",
+  "ram_gb": 16,
+  "gpu": "NVIDIA GeForce RTX 3060 12 GB, driver 621.24",
+  "cuda_runtime": "via torch 2.8.0+cu128 wheels (no system CUDA toolkit needed)",
+  "winget": "1.29.380"
+ },
+ "tools": {
+  "python": "3.13.12 (user install, %LOCALAPPDATA%\\Programs\\Python\\Python313; py launcher)",
+  "node": "22.22.2",
+  "npm": "10.9.7",
+  "git": "2.53.0",
+  "gh": "2.106.1 (logged in)",
+  "uv": "0.12.3",
+  "ffmpeg": "9.0.2 full_build gyan.dev via winget Gyan.FFmpeg (WinGet\\Links)",
+  "claude_code_cli": "2.1.323 (desktop app bundles 2.1.335)",
+  "npm_globals": [
+   "omniroute@3.8.54"
+  ]
+ },
+ "skills": {
+  "project_dir": "D:/Adobe Pr Exports/Ai Edits/.claude/skills",
+  "mechanism": "real folders (not links); third-party ones installed with `npx skills add`, pinned in skills-lock.json",
+  "list": [
+   {
+    "name": "after-effects",
+    "kb": 57,
+    "files": 10,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "iart-ai/motion-design-skills",
+    "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+    "skillPath": "skills/after-effects/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "animation-principles",
+    "kb": 28,
+    "files": 5,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "iart-ai/motion-design-skills",
+    "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+    "skillPath": "skills/animation-principles/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "article-highlights",
+    "kb": 1930,
+    "files": 2,
+    "scripts": 0,
+    "has_assets": true,
+    "source": "Liamrjohnston/remotion-motion-graphics-skill",
+    "commit": "b860c7921f2220b9e2a84e815ba0ae7b10858f08",
+    "skillPath": "skills/article-highlights/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "audiogram",
+    "kb": 20,
+    "files": 3,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "iart-ai/youtube-video-skills",
+    "commit": "7838388571a3a6301bf5633e91941f9dfed0abfd",
+    "skillPath": "skills/audiogram/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "beat-sync-editing",
+    "kb": 20,
+    "files": 3,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "iart-ai/motion-design-skills",
+    "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+    "skillPath": "skills/beat-sync-editing/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "cinematic-camera",
+    "kb": 6,
+    "files": 1,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "Liamrjohnston/remotion-motion-graphics-skill",
+    "commit": "b860c7921f2220b9e2a84e815ba0ae7b10858f08",
+    "skillPath": "skills/cinematic-camera/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "color-motion",
+    "kb": 30,
+    "files": 4,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "iart-ai/motion-design-skills",
+    "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+    "skillPath": "skills/color-motion/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "decoded-shorts",
+    "kb": 11,
+    "files": 1,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "own (owner-written playbook)",
+    "license": "owner"
+   },
+   {
+    "name": "ffmpeg-skill",
+    "kb": 18490,
+    "files": 262,
+    "scripts": 68,
+    "has_assets": true,
+    "source": "kajisho5/ffmpeg-skill",
+    "version": "4.40.8",
+    "license": "MIT",
+    "note": "has its own MCP server mcp/server.py (not registered) and package bin"
+   },
+   {
+    "name": "kinetic-typography",
+    "kb": 15,
+    "files": 3,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "iart-ai/kinetic-typography-skills",
+    "commit": "2b79c81230c6647a344844f9ed53b6fa07f3f1f9",
+    "skillPath": "skills/kinetic-typography/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "logo-animation",
+    "kb": 16,
+    "files": 3,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "iart-ai/motion-design-skills",
+    "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+    "skillPath": "skills/logo-animation/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "lower-thirds",
+    "kb": 36,
+    "files": 4,
+    "scripts": 1,
+    "has_assets": false,
+    "source": "iart-ai/lower-thirds-skills",
+    "commit": "58d3623da95a2c97a4890a2d3f6d9d67e040b3d7",
+    "skillPath": "skills/lower-thirds/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "motion-art-direction",
+    "kb": 17,
+    "files": 3,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "iart-ai/motion-design-skills",
+    "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+    "skillPath": "skills/motion-art-direction/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "motion-background",
+    "kb": 21,
+    "files": 3,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "iart-ai/motion-design-skills",
+    "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+    "skillPath": "skills/motion-background/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "motion-graphics",
+    "kb": 15374,
+    "files": 30,
+    "scripts": 1,
+    "has_assets": true,
+    "source": "Liamrjohnston/remotion-motion-graphics-skill",
+    "commit": "b860c7921f2220b9e2a84e815ba0ae7b10858f08",
+    "skillPath": "skills/motion-graphics/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "pixelfx",
+    "kb": 12,
+    "files": 1,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "patch-gg/pixelfx",
+    "license": "MIT",
+    "note": "SKILL.md only; library itself fetched on use (Node 18+)"
+   },
+   {
+    "name": "remotion-best-practices",
+    "kb": 447,
+    "files": 133,
+    "scripts": 10,
+    "has_assets": false,
+    "source": "remotion-dev/skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skillPath": "skills/remotion-best-practices/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "remotion-captions",
+    "kb": 17,
+    "files": 6,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "remotion-dev/skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skillPath": "skills/remotion-captions/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "remotion-create",
+    "kb": 5,
+    "files": 5,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "remotion-dev/skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skillPath": "skills/remotion-create/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "remotion-docs",
+    "kb": 3,
+    "files": 3,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "remotion-dev/skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skillPath": "skills/remotion-docs/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "remotion-elements",
+    "kb": 7,
+    "files": 3,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "remotion-dev/skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skillPath": "skills/remotion-elements/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "remotion-interactivity",
+    "kb": 24,
+    "files": 5,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "remotion-dev/skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skillPath": "skills/remotion-interactivity/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "remotion-license",
+    "kb": 2,
+    "files": 3,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "remotion-dev/skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skillPath": "skills/remotion-license/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "remotion-maps",
+    "kb": 104,
+    "files": 23,
+    "scripts": 5,
+    "has_assets": false,
+    "source": "remotion-dev/skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skillPath": "skills/remotion-maps/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "remotion-markup",
+    "kb": 231,
+    "files": 59,
+    "scripts": 5,
+    "has_assets": false,
+    "source": "remotion-dev/skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skillPath": "skills/remotion-markup/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "remotion-motion-graphics",
+    "kb": 23,
+    "files": 4,
+    "scripts": 1,
+    "has_assets": false
+   },
+   {
+    "name": "remotion-multimedia",
+    "kb": 7,
+    "files": 6,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "remotion-dev/skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skillPath": "skills/remotion-multimedia/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "remotion-render",
+    "kb": 26,
+    "files": 5,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "remotion-dev/skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skillPath": "skills/remotion-render/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "remotion-saas",
+    "kb": 9,
+    "files": 6,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "remotion-dev/skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skillPath": "skills/remotion-saas/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "remotion-studio",
+    "kb": 3,
+    "files": 3,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "remotion-dev/skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skillPath": "skills/remotion-studio/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "remotion-upgrade",
+    "kb": 3,
+    "files": 3,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "remotion-dev/skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skillPath": "skills/remotion-upgrade/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "remotion-video",
+    "kb": 17,
+    "files": 3,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "iart-ai/motion-design-skills",
+    "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+    "skillPath": "skills/remotion-video/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "shot-composition",
+    "kb": 19,
+    "files": 3,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "iart-ai/motion-design-skills",
+    "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+    "skillPath": "skills/shot-composition/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "sound-effects",
+    "kb": 2459,
+    "files": 118,
+    "scripts": 2,
+    "has_assets": true,
+    "source": "Barty-Bart/motion-graphics (npx skills add Barty-Bart/motion-graphics)",
+    "license": "MIT code, CC0 sfx; Mixkit fetched at runtime",
+    "note": "needs ffmpeg + Python 3.10+, makes its own librosa venv"
+   },
+   {
+    "name": "storytelling-hooks",
+    "kb": 16,
+    "files": 4,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "yaxeen/storytelling-skills",
+    "license": "MIT",
+    "note": "copied by hand 2026-12-05 (SOURCE.txt)"
+   },
+   {
+    "name": "terminal-inserts",
+    "kb": 4044,
+    "files": 5,
+    "scripts": 0,
+    "has_assets": true,
+    "source": "Liamrjohnston/remotion-motion-graphics-skill",
+    "commit": "b860c7921f2220b9e2a84e815ba0ae7b10858f08",
+    "skillPath": "skills/terminal-inserts/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   },
+   {
+    "name": "threejs-animation",
+    "kb": 22,
+    "files": 2,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "CloudAI-X/threejs-skills",
+    "license": "MIT"
+   },
+   {
+    "name": "threejs-asset-pipeline",
+    "kb": 19,
+    "files": 2,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "CloudAI-X/threejs-skills",
+    "license": "MIT"
+   },
+   {
+    "name": "threejs-fundamentals",
+    "kb": 25,
+    "files": 2,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "CloudAI-X/threejs-skills",
+    "license": "MIT"
+   },
+   {
+    "name": "threejs-geometry",
+    "kb": 26,
+    "files": 2,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "CloudAI-X/threejs-skills",
+    "license": "MIT"
+   },
+   {
+    "name": "threejs-interaction",
+    "kb": 23,
+    "files": 2,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "CloudAI-X/threejs-skills",
+    "license": "MIT"
+   },
+   {
+    "name": "threejs-lighting",
+    "kb": 24,
+    "files": 2,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "CloudAI-X/threejs-skills",
+    "license": "MIT"
+   },
+   {
+    "name": "threejs-loaders",
+    "kb": 23,
+    "files": 2,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "CloudAI-X/threejs-skills",
+    "license": "MIT"
+   },
+   {
+    "name": "threejs-materials",
+    "kb": 28,
+    "files": 2,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "CloudAI-X/threejs-skills",
+    "license": "MIT"
+   },
+   {
+    "name": "threejs-performance",
+    "kb": 26,
+    "files": 2,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "CloudAI-X/threejs-skills",
+    "license": "MIT"
+   },
+   {
+    "name": "threejs-postprocessing",
+    "kb": 28,
+    "files": 2,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "CloudAI-X/threejs-skills",
+    "license": "MIT"
+   },
+   {
+    "name": "threejs-react-three-fiber",
+    "kb": 31,
+    "files": 2,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "CloudAI-X/threejs-skills",
+    "license": "MIT"
+   },
+   {
+    "name": "threejs-shaders",
+    "kb": 27,
+    "files": 2,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "CloudAI-X/threejs-skills",
+    "license": "MIT"
+   },
+   {
+    "name": "threejs-textures",
+    "kb": 24,
+    "files": 2,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "CloudAI-X/threejs-skills",
+    "license": "MIT"
+   },
+   {
+    "name": "youtube-intro-outro",
+    "kb": 22,
+    "files": 3,
+    "scripts": 0,
+    "has_assets": false,
+    "source": "iart-ai/youtube-video-skills",
+    "commit": "7838388571a3a6301bf5633e91941f9dfed0abfd",
+    "skillPath": "skills/youtube-intro-outro/SKILL.md",
+    "installed_by": "npx skills add (skills-lock.json v2)"
+   }
+  ],
+  "user_dir": {
+   "path": "~/.claude/skills",
+   "video_relevant": [],
+   "other": [
+    "graphify (real folder)",
+    "12 roblox-* skills = directory junctions into D:/Roblox Studio Games/roblox-gamekit/claude/skills"
+   ],
+   "agents": "~/.claude/agents -> roblox-gamekit/claude/agents (junction)"
+  }
+ },
+ "plugins": {
+  "cli_installed": [
+   {
+    "id": "ponytail@ponytail",
+    "marketplace": "DietrichGebert/ponytail",
+    "version": "5.3.3",
+    "scope": "user",
+    "video_relevant": "workflow (always on)"
+   }
+  ],
+  "account_directory_plugins": [
+   {
+    "name": "superpowers",
+    "repo": "obra/superpowers",
+    "video_relevant": "yes (brainstorming/plans/verification)"
+   },
+   {
+    "name": "frontend-design",
+    "repo": "anthropics/claude-plugins-official plugins/frontend-design",
+    "video_relevant": "yes (visual design taste for Remotion frames)"
+   },
+   {
+    "name": "engineering",
+    "repo": "anthropics/knowledge-work-plugins engineering",
+    "video_relevant": "no"
+   },
+   {
+    "name": "feature-dev",
+    "repo": "anthropics/claude-plugins-official",
+    "video_relevant": "no"
+   },
+   {
+    "name": "code-simplifier",
+    "repo": "anthropics/claude-plugins-official",
+    "video_relevant": "marginal"
+   },
+   {
+    "name": "claude-code-setup",
+    "repo": "anthropics/claude-plugins-official",
+    "video_relevant": "no"
+   },
+   {
+    "name": "github",
+    "repo": "anthropics/claude-plugins-official external_plugins/github",
+    "video_relevant": "marginal (hosting via gh instead)"
+   },
+   {
+    "name": "vercel",
+    "repo": "vercel/vercel-plugin",
+    "video_relevant": "no"
+   },
+   {
+    "name": "render",
+    "repo": "render-oss/render-plugin-claude-code",
+    "video_relevant": "no"
+   },
+   {
+    "name": "roblox-dev",
+    "repo": "ivar-anon/roblox-dev",
+    "video_relevant": "no"
+   }
+  ],
+  "account_uploaded_plugins": [
+   "humanizer",
+   "episode-to-content-pack"
+  ],
+  "note": "Directory/uploaded plugins arrive with the Claude account in the desktop app; not in ~/.claude/plugins/installed_plugins.json."
+ },
+ "mcp": {
+  "local_stdio": [
+   {
+    "name": "premiere-pro",
+    "scope": "project (.mcp.json in Ai Edits)",
+    "command": "npx -y premiere-pro-mcp@1.31.0",
+    "repo": "leancoderkavy/premiere-pro-mcp",
+    "license": "MIT",
+    "needs": "CEP bridge MCPBridgeCEP in %APPDATA%/Adobe/CEP/extensions (installed bundle 1.25.0) + PlayerDebugMode=1 for CSXS.4-22; install with `premiere-pro-mcp --install-cep`; check `--doctor`",
+    "video_relevant": true
+   },
+   {
+    "name": "blender",
+    "scope": "user",
+    "command": "cmd /c uvx mcp-for-blender@2.2.7",
+    "env_names": [
+     "DISABLE_TELEMETRY"
+    ],
+    "video_relevant": "optional (3D)",
+    "owned_by": "roblox-gamekit"
+   },
+   {
+    "name": "Roblox_Studio",
+    "scope": "user",
+    "owned_by": "roblox-gamekit",
+    "video_relevant": "only for Roblox gameplay captures"
+   },
+   {
+    "name": "omniroute",
+    "scope": "user",
+    "command": "omniroute --mcp",
+    "owned_by": "roblox-gamekit (optional)",
+    "video_relevant": "no"
+   }
+  ],
+  "available_not_registered": [
+   {
+    "name": "ffmpeg-skill MCP",
+    "path": ".claude/skills/ffmpeg-skill/mcp/server.py"
+   }
+  ],
+  "claude_ai_connectors": [
+   {
+    "name": "Elevenlabs MCP",
+    "video_relevant": "yes: voice (creative_generate_speech), SFX, voice design"
+   },
+   {
+    "name": "Buffer",
+    "video_relevant": "yes: scheduling YT Shorts + IG Reels"
+   },
+   {
+    "name": "Higgsfield",
+    "video_relevant": "yes: image/video generation, SFX search"
+   },
+   {
+    "name": "Canva",
+    "video_relevant": "optional: thumbnails/covers"
+   },
+   {
+    "name": "Google Drive",
+    "video_relevant": "optional"
+   },
+   {
+    "name": "github",
+    "video_relevant": "marginal (gh CLI does hosting)"
+   },
+   {
+    "name": "Google Calendar",
+    "video_relevant": "no"
+   },
+   {
+    "name": "Google Docs",
+    "video_relevant": "no"
+   },
+   {
+    "name": "Claude Docs",
+    "video_relevant": "no"
+   },
+   {
+    "name": "Vercel",
+    "video_relevant": "no"
+   },
+   {
+    "name": "Render",
+    "video_relevant": "no"
+   }
+  ],
+  "desktop_builtin": [
+   "claude-artifacts",
+   "scheduled-tasks (decoded-daily-topup)",
+   "Claude_Browser",
+   "computer-use",
+   "claude-in-chrome"
+  ],
+  "desktop_claude_desktop_config_mcpServers": "none"
+ },
+ "scheduled_tasks": [
+  {
+   "name": "decoded-daily-topup",
+   "path": "~/.claude/scheduled-tasks/decoded-daily-topup/SKILL.md",
+   "when": "daily 05:00 IST",
+   "uses": [
+    "Buffer connector",
+    "tools/decoded_host.ps1",
+    "channel-system/decoded-queue.json"
+   ]
+  }
+ ],
+ "venvs": {
+  "whisperx-venv": {
+   "python": "3.13.12",
+   "size": "8.0 GB",
+   "packages": 102,
+   "key": [
+    "faster-whisper==1.2.1",
+    "ctranslate2==4.9.1",
+    "whisperx==3.8.6",
+    "torch==2.8.0+cu128",
+    "torchaudio==2.8.0+cu128",
+    "pyannote-audio==4.1.1",
+    "transformers==4.57.6",
+    "numpy==2.5.4"
+   ],
+   "used_by": [
+    "transcribe.py (faster-whisper large-v3-turbo, cuda int8_float16)",
+    "voice_qa.py (json+numpy only)",
+    "words_ts.py"
+   ],
+   "freeze": [
+    "aiohappyeyeballs==2.7.1",
+    "aiohttp==3.14.5",
+    "aiosignal==1.4.0",
+    "alembic==1.20.1",
+    "asteroid-filterbanks==0.4.0",
+    "attrs==26.1.0",
+    "av==19.0.2",
+    "certifi==2026.11.20",
+    "charset-normalizer==3.5.3",
+    "click==8.5.1",
+    "cloudpickle==3.1.3",
+    "colorama==0.4.6",
+    "colorlog==6.12.0",
+    "contourpy==1.4.0",
+    "ctranslate2==4.9.1",
+    "cycler==0.12.1",
+    "defusedxml==0.7.1",
+    "einops==0.8.2",
+    "faster-whisper==1.2.1",
+    "filelock==4.2.4",
+    "flatbuffers==25.12.19",
+    "fonttools==4.69.1",
+    "frozenlist==1.8.0",
+    "fsspec==2026.9.0",
+    "googleapis-common-protos==1.76.0",
+    "grpcio==1.85.4",
+    "huggingface_hub==0.36.2",
+    "idna==3.20",
+    "Jinja2==3.1.6",
+    "joblib==1.6.0",
+    "julius==0.2.8",
+    "kiwisolver==1.5.1",
+    "lightning==2.6.6",
+    "lightning-utilities==0.15.3",
+    "Mako==1.4.3",
+    "markdown-it-py==4.3.0",
+    "MarkupSafe==3.0.3",
+    "matplotlib==3.11.2",
+    "mdurl==0.1.2",
+    "mpmath==1.3.0",
+    "multidict==7.2.1",
+    "narwhals==2.29.0",
+    "networkx==3.7",
+    "nltk==3.10.4",
+    "numpy==2.5.4",
+    "omegaconf==2.4.0",
+    "onnxruntime==1.32.0",
+    "opentelemetry-api==1.45.2",
+    "opentelemetry-exporter-http-transport==0.66b2",
+    "opentelemetry-exporter-otlp==1.45.2",
+    "opentelemetry-exporter-otlp-common==0.66b2",
+    "opentelemetry-exporter-otlp-proto-common==1.45.2",
+    "opentelemetry-exporter-otlp-proto-grpc==1.45.2",
+    "opentelemetry-exporter-otlp-proto-http==1.45.2",
+    "opentelemetry-proto==1.45.2",
+    "opentelemetry-sdk==1.45.2",
+    "opentelemetry-semantic-conventions==0.66b2",
+    "optuna==5.1.0",
+    "packaging==26.4",
+    "pandas==3.1.1",
+    "pillow==13.0.0",
+    "primePy==1.3",
+    "propcache==0.5.4",
+    "protobuf==7.36.2",
+    "pyannote-audio==4.1.1",
+    "pyannote-core==6.1.0",
+    "pyannote-database==6.3.0",
+    "pyannote-metrics==4.2.0",
+    "pyannote-pipeline==4.1.0",
+    "pyannoteai-sdk==0.4.0",
+    "Pygments==2.21.0",
+    "pyparsing==3.3.3",
+    "python-dateutil==4.0.0",
+    "pytorch-lightning==2.6.6",
+    "pytorch-metric-learning==2.9.0",
+    "PyYAML==6.0.4",
+    "regex==2026.11.25",
+    "requests==2.34.2",
+    "rich==15.0.0",
+    "safetensors==0.8.0",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+    "setuptools==78.1.0",
+    "sortedcontainers==2.4.0",
+    "SQLAlchemy==2.1.9",
+    "sympy==1.14.0",
+    "threadpoolctl==3.8.0",
+    "tokenizers==0.22.2",
+    "torch==2.8.0+cu128",
+    "torch-audiomentations==0.12.0",
+    "torch_pitch_shift==1.2.5",
+    "torchaudio==2.8.0+cu128",
+    "torchcodec==0.7.0",
+    "torchmetrics==1.9.0",
+    "torchvision==0.23.0+cu128",
+    "tqdm==4.70.1",
+    "transformers==4.57.6",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.6",
+    "urllib3==2.8.0",
+    "whisperx==3.8.6",
+    "yarl==1.25.1"
+   ]
+  },
+  "audio-venv": {
+   "python": "3.13.12",
+   "size": "413 MB",
+   "key": [
+    "librosa==1.0.1",
+    "soundfile==0.14.0",
+    "numpy==2.5.5",
+    "scipy==1.18.1"
+   ],
+   "used_by": [
+    "sfx_stem.py"
+   ],
+   "freeze": [
+    "certifi==2026.11.20",
+    "cffi==2.1.1",
+    "charset-normalizer==3.5.3",
+    "cloudpickle==3.1.3",
+    "decorator==5.3.2",
+    "idna==3.20",
+    "joblib==1.6.0",
+    "lazy-loader==0.6",
+    "librosa==1.0.1",
+    "llvmlite==0.50.0",
+    "msgpack==1.2.4",
+    "narwhals==2.29.0",
+    "numba==0.68.1",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "platformdirs==4.14.9",
+    "pooch==1.9.0",
+    "pycparser==3.12",
+    "requests==2.34.2",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+    "soundfile==0.14.0",
+    "soxr==1.1.0",
+    "threadpoolctl==3.8.0",
+    "typing_extensions==4.16.0",
+    "urllib3==2.8.0"
+   ]
+  },
+  "kokoro-venv": {
+   "python": "3.13.12",
+   "size": "154 MB",
+   "key": [
+    "kokoro-onnx==0.6.1",
+    "onnxruntime==1.32.0",
+    "phonemizer==3.6.0",
+    "espeakng-loader==0.2.4"
+   ],
+   "used_by": [
+    "tts_kokoro.py (CPU)"
+   ],
+   "freeze": [
+    "attrs==26.1.0",
+    "cffi==2.1.1",
+    "cloudpickle==3.1.3",
+    "dlinfo==2.0.0",
+    "espeakng-loader==0.2.4",
+    "flatbuffers==25.12.19",
+    "joblib==1.6.0",
+    "kokoro-onnx==0.6.1",
+    "numpy==2.5.5",
+    "onnxruntime==1.32.0",
+    "packaging==26.4",
+    "phonemizer==3.6.0",
+    "protobuf==7.36.2",
+    "pycparser==3.12",
+    "soundfile==0.14.0",
+    "typing_extensions==4.16.0"
+   ]
+  }
+ },
+ "model_files": [
+  {
+   "name": "kokoro-v1.0.onnx",
+   "bytes": 325532387,
+   "sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+   "source": "thewh1teagle/kokoro-onnx release model-files-v1.0 (verify)"
+  },
+  {
+   "name": "voices-v1.0.bin",
+   "bytes": 28214398,
+   "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+   "source": "same release"
+  },
+  {
+   "name": "faster-whisper large-v3-turbo",
+   "hf_repo": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+   "size": "1.6 GB",
+   "where": "~/.cache/huggingface/hub (auto-download on first run)"
+  }
+ ],
+ "tool_scripts": [
+  "transcribe.py",
+  "voice_qa.py",
+  "voice_edit.py",
+  "words_ts.py",
+  "tts_kokoro.py",
+  "sfx_stem.py",
+  "review_kit.py",
+  "tile.py",
+  "grey_keep_object.py",
+  "safe-run.ps1",
+  "render-chunks.ps1",
+  "stills.ps1",
+  "zone-build.ps1",
+  "zone-patch.ps1",
+  "decoded_host.ps1"
+ ],
+ "remotion": {
+  "project": "channel-system/remotion",
+  "remotion": "4.0.547",
+  "node_engines": "^20.19 || ^22.13 || >=24",
+  "config": [
+   "Config.setRspack(true)",
+   "Config.setChromiumOpenGlRenderer('angle')"
+  ],
+  "dependencies": {
+   "@fontsource/unbounded": "5.3.0",
+   "@phosphor-icons/react": "2.1.10",
+   "@react-three/fiber": "9.8.2",
+   "@react-three/postprocessing": "3.2.2",
+   "@react-three/rapier": "2.2.0",
+   "@remotion/cli": "4.0.547",
+   "@remotion/effects": "4.0.547",
+   "@remotion/google-fonts": "4.0.547",
+   "@remotion/noise": "4.0.547",
+   "@remotion/paths": "4.0.547",
+   "@remotion/three": "4.0.547",
+   "flubber": "0.4.2",
+   "lucide-react": "1.82.0",
+   "opentype.js": "2.0.0",
+   "postprocessing": "6.39.6",
+   "react": "19.3.1",
+   "react-dom": "19.3.1",
+   "remotion": "4.0.547",
+   "three": "0.187.0",
+   "zod": "4.6.7"
+  },
+  "devDependencies": {
+   "@remotion/eslint-config-flat": "4.0.547",
+   "@types/react": "19.3.0",
+   "@types/three": "0.187.0",
+   "@types/web": "0.0.166",
+   "eslint": "10.15.0",
+   "prettier": "3.8.1",
+   "typescript": "5.9.3"
+  },
+  "browser": "chrome-headless-shell under node_modules/.remotion (fetched by `npx remotion browser ensure`)"
+ },
+ "fonts": {
+  "google_fonts_loaded_at_render": [
+   "Inter",
+   "Geist",
+   "GeistMono",
+   "JetBrainsMono",
+   "Unbounded",
+   "SpaceGrotesk",
+   "InstrumentSerif",
+   "DelaGothicOne",
+   "LilitaOne",
+   "Montserrat",
+   "Nunito",
+   "Roboto"
+  ],
+  "bundled_files": [
+   "channel-system/assets/fonts: Geist[wght].ttf, GeistMono[wght].ttf, Unbounded[wght].ttf (+OFL)",
+   "remotion/public/fonts/unbounded-latin-900-normal.woff",
+   "@fontsource/unbounded 5.3.0"
+  ],
+  "os_installed_user_fonts": [
+   "InstrumentSerif",
+   "Montserrat",
+   "MontserratAlternates"
+  ],
+  "decoded_caption_font": "Inter 800"
+ },
+ "channel_assets": {
+  "path": "channel-system/assets",
+  "dirs": {
+   "downloads": "25 MB/1304 files",
+   "fonts": "1.2 MB",
+   "icons": "3.3 MB (lucide-static 1.82.0)",
+   "logos": "1.4 MB",
+   "sfx": "2.6 MB (own, gen-sfx.mjs)"
+  }
+ },
+ "env": {
+  "video_key_env_vars_set": [],
+  "note": "No ELEVENLABS/BUFFER/HIGGSFIELD key env vars exist: all three are used through claude.ai connectors (OAuth in the app). Own scripts read no key env vars.",
+  "other_user_env_names_present": [
+   "BLENDER",
+   "CF_ACCOUNT_ID",
+   "CF_API_TOKEN",
+   "HF_TOKEN",
+   "KILN_HOME",
+   "ROBLOX_AI_HOME",
+   "ROBLOX_API_KEY",
+   "ROBLOX_GAMEKIT",
+   "ROBLOX_GAMES_HOME",
+   "ROBLOX_USER_ID",
+   "ROBLOX_VFX_LIB"
+  ]
+ },
+ "hosting": {
+  "public_media_repo": "<owner>/swertz-decoded-media cloned at tools/decoded-media; gh CLI auth",
+  "script": "tools/decoded_host.ps1 (PowerShell only)"
+ },
+ "adobe": {
+  "premiere": [
+   "2020",
+   "2023",
+   "2026"
+  ],
+  "after_effects": [
+   "2020"
+  ],
+  "media_encoder": [
+   "2020"
+  ],
+  "note": "not installable by script (Creative Cloud sign-in)"
+ },
+ "findings": [
+  "premiere-pro-mcp server pinned 1.31.0 in .mcp.json but the installed CEP bridge is 1.25.0: version skew",
+  "scheduled task decoded-daily-topup still lists firstComment while DECODED-POSTING.md says never send it",
+  "transcribe.py hard-codes device=cuda: needs a cpu/mlx path for macOS",
+  "whisperx-venv is 8 GB but the pipeline only uses faster-whisper; whisperx/pyannote unused by own scripts",
+  "all tool scripts are .ps1 for orchestration: need Python or sh equivalents for macOS",
+  "motion-graphics SKILL.md description was edited locally: vendor skills, do not re-download blindly"
+ ]
+}

@@ -1,0 +1,38 @@
+# LOCAL.md for shorts-kit
+
+`LOCAL.md` is this machine's and is never committed. Never write a key or token here; record only the NAME of
+the environment variable that holds it. Written by the kit's setup ({{OS}}, {{DATE}}); rewrite it with
+`{{PYTHON}} "{{KIT}}{{SEP}}setup{{SEP}}kit.py" local-md --force`.
+
+## Folders
+
+- The kit (skills, playbooks, tools, templates, setup): `{{KIT}}` (env `SHORTS_KIT`). `~/.claude/skills/*` are
+  links into it: an edit to a skill is an edit to the kit; commit it there.
+- Channels: `{{SHORTS_HOME}}` (env `SHORTS_HOME`), one folder per channel, each its own git repo. New one:
+  `{{PYTHON}} "{{KIT}}{{SEP}}setup{{SEP}}kit.py" new-channel "<Name>"`.
+- Machine-local venvs, models and caches (never a channel, never in git): `{{AI}}` (env `SHORTS_AI_HOME`).
+
+## Tools and the python to run each with
+
+Tools folder: `{{TOOLS}}`. Each tool's first docstring line names its venv.
+
+| venv | python | used by |
+|---|---|---|
+| whisper | `{{PY_WHISPER}}` | transcribe.py (device here: {{WHISPER_DEVICE}}), words_ts.py |
+| audio | `{{PY_AUDIO}}` | sfx_stem, mix_qa, voice_qa, voice_edit, review_kit, tile, stills |
+| tts | `{{PY_TTS}}` | Kokoro voice (models in `{{KOKORO}}`) |
+| any | `{{PYTHON}}` | safe_run, render_chunks, el_tts, asset_hunt, host_media (standard library) |
+
+Run tools with `-I` (isolated) when they read downloaded files.
+
+- ffmpeg: `{{FFMPEG}}`
+- node: `{{NODE}}`
+- Premiere Pro MCP: server `premiere-pro` (user scope), pin {{PREMIERE_PIN}} for server and CEP bridge.
+
+## Accounts and keys (names only, never values)
+
+- ElevenLabs, Buffer, Higgsfield: claude.ai connectors (OAuth in the app). Channel ids and voice ids live in
+  each channel's `voice.json` / `posting.json`, never here.
+- Env vars: `ELEVENLABS_API_KEY` (recommended, el_tts.py), `PEXELS_API_KEY`, `PIXABAY_API_KEY`,
+  `FREESOUND_API_KEY`, `SMITHSONIAN_API_KEY` (asset_hunt.py), `HF_TOKEN` (gated models only).
+  Status: `{{PYTHON}} "{{KIT}}{{SEP}}setup{{SEP}}kit.py" secrets`.

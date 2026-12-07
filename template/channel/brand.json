@@ -1,0 +1,24 @@
+{
+  "_doc": "Channel look values read by the Remotion project (src/lib/theme.ts themeFrom: palette keys must be Theme slots, unknown keys throw). Empty = kit default. Meanings of the colours live in CHANNEL.md (Palette). Fill with the owner at channel start.",
+  "channel": "{{NAME}}",
+  "slug": "{{SLUG}}",
+  "palette": {
+    "bg": "",
+    "bg2": "",
+    "ink": "",
+    "accent": "",
+    "accent2": "",
+    "accent3": "",
+    "capInk": ""
+  },
+  "fonts": {
+    "sans": "Inter",
+    "serif": "",
+    "mono": ""
+  },
+  "logo": "",
+  "safe": {
+    "_doc": "Layout zones come from house-numbers.md; put only this channel's overrides here.",
+    "overrides": {}
+  }
+}

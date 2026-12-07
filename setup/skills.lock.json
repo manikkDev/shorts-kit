@@ -1,0 +1,269 @@
+{
+  "_doc": "Vendored third-party skills: where each came from. local_edits=true means the kit's copy differs from upstream on purpose (say why in 'edits'). Update with the commit when re-vendoring.",
+  "version": 1,
+  "skills": {
+    "remotion-best-practices": {
+      "upstream": "remotion-dev/skills",
+      "path": "skills/remotion-best-practices",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "269ff3a2eef0fcbb17e01ee5dbf1488438156e60091703f65932185fca239728",
+      "licence": "Remotion skills repo (see remotion-license skill; Remotion's own licence)",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "remotion-captions": {
+      "upstream": "remotion-dev/skills",
+      "path": "skills/remotion-captions",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "25753a6f91013f5f9141109173a5adb2313613dcd6a99ba6e47c1f1350d831c5",
+      "licence": "Remotion skills repo (see remotion-license skill; Remotion's own licence)",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "remotion-create": {
+      "upstream": "remotion-dev/skills",
+      "path": "skills/remotion-create",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "c0efb53c12e6cd08b364179bac63f786d954be3a966972c3aa48a8994394bb94",
+      "licence": "Remotion skills repo (see remotion-license skill; Remotion's own licence)",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "remotion-docs": {
+      "upstream": "remotion-dev/skills",
+      "path": "skills/remotion-docs",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "fc7ce0e9b7d1b847484f48fd9305e44463e2995b7d8a19aefef0fa81a12c93d9",
+      "licence": "Remotion skills repo (see remotion-license skill; Remotion's own licence)",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "remotion-elements": {
+      "upstream": "remotion-dev/skills",
+      "path": "skills/remotion-elements",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "d5b32cd2c6085cde92750f0fc972288207e41adebfa755d23d18d98d5c7ebd5d",
+      "licence": "Remotion skills repo (see remotion-license skill; Remotion's own licence)",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "remotion-interactivity": {
+      "upstream": "remotion-dev/skills",
+      "path": "skills/remotion-interactivity",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "29e92af8b1ba4ca89e939f5a8f52e5d257c69b1cc68ceb4576f9764d214176e2",
+      "licence": "Remotion skills repo (see remotion-license skill; Remotion's own licence)",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "remotion-license": {
+      "upstream": "remotion-dev/skills",
+      "path": "skills/remotion-license",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "ebce324360283256ea60c30ed4251e8a72a6005f3f232ef6682706531c25a54d",
+      "licence": "Remotion skills repo (see remotion-license skill; Remotion's own licence)",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "remotion-markup": {
+      "upstream": "remotion-dev/skills",
+      "path": "skills/remotion-markup",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "7203452651b1edaafd61c74b3f350ea6ba2b6b03be6ea3d38fe1a0c998b313c6",
+      "licence": "Remotion skills repo (see remotion-license skill; Remotion's own licence)",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "remotion-multimedia": {
+      "upstream": "remotion-dev/skills",
+      "path": "skills/remotion-multimedia",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "85fed69a46d8b49f2bb5e668f8884d3f7800e35253310013fdf276fe0db8dcbf",
+      "licence": "Remotion skills repo (see remotion-license skill; Remotion's own licence)",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "remotion-render": {
+      "upstream": "remotion-dev/skills",
+      "path": "skills/remotion-render",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "7d25456c4bef616ed1abe735febb8a061408bee4eca6df0ac118b436db4c6707",
+      "licence": "Remotion skills repo (see remotion-license skill; Remotion's own licence)",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "remotion-studio": {
+      "upstream": "remotion-dev/skills",
+      "path": "skills/remotion-studio",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "4cc6a4cb0670acbf0b7ff48c7435f45e904d459cda05d91ec050fda975d95980",
+      "licence": "Remotion skills repo (see remotion-license skill; Remotion's own licence)",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "remotion-upgrade": {
+      "upstream": "remotion-dev/skills",
+      "path": "skills/remotion-upgrade",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "ef70077c9c394e442e832f712cc919733220cd7e81fb1ab76052ead5a1aa65ca",
+      "licence": "Remotion skills repo (see remotion-license skill; Remotion's own licence)",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "animation-principles": {
+      "upstream": "iart-ai/motion-design-skills",
+      "path": "skills/animation-principles",
+      "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "429233e8c4a429b072130b231afb072eace2f5f5e9d6d7c7566ed8c2bd4aec83",
+      "licence": "none in folder: check upstream before sharing",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "motion-art-direction": {
+      "upstream": "iart-ai/motion-design-skills",
+      "path": "skills/motion-art-direction",
+      "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "4a43cd9cd57b01e77e3c76e63a4722b3c8a74277aae1d9d471a93e7fea8a7038",
+      "licence": "none in folder: check upstream before sharing",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "shot-composition": {
+      "upstream": "iart-ai/motion-design-skills",
+      "path": "skills/shot-composition",
+      "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "a2d2e603a077f879bcaacd696e5cef5a4b62b1f0fc4d21ecf5e446466b7bfdb4",
+      "licence": "none in folder: check upstream before sharing",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "kinetic-typography": {
+      "upstream": "iart-ai/kinetic-typography-skills",
+      "path": "skills/kinetic-typography",
+      "commit": "2b79c81230c6647a344844f9ed53b6fa07f3f1f9",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "7f5a42a68017f67a8dc140ecf676820319cd22b98b909f9e8b615448baf19d8c",
+      "licence": "none in folder: check upstream before sharing",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "color-motion": {
+      "upstream": "iart-ai/motion-design-skills",
+      "path": "skills/color-motion",
+      "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "9a903f9da53b2c5f7128020a7d5ca8aa05b56fce24e9e2a09c10fd3a7f2e788a",
+      "licence": "none in folder: check upstream before sharing",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "beat-sync-editing": {
+      "upstream": "iart-ai/motion-design-skills",
+      "path": "skills/beat-sync-editing",
+      "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "0d5cbde0dd3707e9fd688fdaf407648dbbb5792da3513d5abc6f5dc0a108640b",
+      "licence": "none in folder: check upstream before sharing",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "cinematic-camera": {
+      "upstream": "Liamrjohnston/remotion-motion-graphics-skill",
+      "path": "skills/cinematic-camera",
+      "commit": "b860c7921f2220b9e2a84e815ba0ae7b10858f08",
+      "installed_by": "npx skills add (Ai Edits skills-lock.json v2)",
+      "upstream_hash": "ba5ce59874c845e380a89cc750693f0ea3d8cefa915614d93b6ef0e63816b74d",
+      "licence": "none in folder: check upstream before sharing",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "threejs-fundamentals": {
+      "upstream": "CloudAI-X/threejs-skills",
+      "commit": null,
+      "licence": "MIT",
+      "how": "installed 2026-12-05 (no lock entry; commit unknown)",
+      "path": "skills/threejs-fundamentals",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "threejs-react-three-fiber": {
+      "upstream": "CloudAI-X/threejs-skills",
+      "commit": null,
+      "licence": "MIT",
+      "how": "installed 2026-12-05 (no lock entry; commit unknown)",
+      "path": "skills/threejs-react-three-fiber",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "threejs-lighting": {
+      "upstream": "CloudAI-X/threejs-skills",
+      "commit": null,
+      "licence": "MIT",
+      "how": "installed 2026-12-05 (no lock entry; commit unknown)",
+      "path": "skills/threejs-lighting",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "threejs-materials": {
+      "upstream": "CloudAI-X/threejs-skills",
+      "commit": null,
+      "licence": "MIT",
+      "how": "installed 2026-12-05 (no lock entry; commit unknown)",
+      "path": "skills/threejs-materials",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "threejs-performance": {
+      "upstream": "CloudAI-X/threejs-skills",
+      "commit": null,
+      "licence": "MIT",
+      "how": "installed 2026-12-05 (no lock entry; commit unknown)",
+      "path": "skills/threejs-performance",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "ffmpeg-skill": {
+      "upstream": "kajisho5/ffmpeg-skill",
+      "commit": null,
+      "version": "4.40.8",
+      "licence": "MIT",
+      "how": "package.json version 4.40.8; docs/ (demo media) not vendored",
+      "path": null,
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "sound-effects": {
+      "upstream": "Barty-Bart/motion-graphics",
+      "commit": null,
+      "licence": "MIT code, CC0 bundled sfx (see LICENSES.md)",
+      "how": "npx skills add (no lock entry; commit unknown)",
+      "path": null,
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    },
+    "storytelling-hooks": {
+      "upstream": "yaxeen/storytelling-skills",
+      "path": "skills/storytelling-hooks",
+      "commit": null,
+      "licence": "MIT",
+      "how": "copied by hand 2026-12-05 (SOURCE.txt)",
+      "local_edits": false,
+      "vendored": "2026-12-07"
+    }
+  }
+}

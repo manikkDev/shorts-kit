@@ -1,0 +1,15 @@
+# {{NAME}} (channel folder, slug `{{SLUG}}`)
+
+This folder is one shorts channel. It is its own git repo (local until the owner says to add a remote).
+
+1. Load the `shorts-kit` skill first (kit: `{{SHORTS_KIT}}`, env `SHORTS_KIT`). It holds the workflow, the
+   owner's taste, the house numbers and the playbooks.
+2. Then read `CHANNEL.md` here: this channel's niche, look, voice, sound, posting and its Overrides of the
+   house numbers. A value in its "Overrides" section beats house-numbers.md for this channel only.
+3. One short = one folder in `videos/<YYYY-MM-DD>-<slug>/`, copied from `videos/_short/`. Its `NOTES.md` is the
+   gate log: read it before acting, update it after every owner OK.
+4. Machine settings and ids: `brand.json` (palette, fonts), `voice.json` (provider, voice id, model, settings),
+   `posting.json` (time zone, slots, Buffer ids, hosting repo), `queue.json` (approved shorts only). Never a key
+   or token in any file here.
+5. Remotion project: `remotion/` (from the kit's template). Heavy jobs only through the kit's `tools/safe_run.py`.
+6. A lesson that helps any channel goes into the kit's `INBOX.md`; a fact true only here goes into `CHANNEL.md`.

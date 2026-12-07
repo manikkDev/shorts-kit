@@ -1,0 +1,5 @@
+{
+  "_doc": "Claude Code preferences the kit carries to every machine. kit.py merges only the keys a machine does not have yet; it never overwrites a setting. Plugins are installed by the plugins step, not here.",
+  "theme": "dark",
+  "autoUpdatesChannel": "latest"
+}

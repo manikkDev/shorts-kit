@@ -1,0 +1,4 @@
+{
+  "_readme": "Only shorts the owner said 'approve' to, for that exact file. The agent never sets approved itself. Item: {slug, file, approved, youtube: {title, description}, instagram: {caption}, scheduled: {dueAt, url, youtubePostId, instagramPostId}, pruned}.",
+  "items": []
+}

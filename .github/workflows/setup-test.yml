@@ -1,0 +1,55 @@
+# Runs the installer's plan (--dry-run) and the doctor on clean Windows and macOS (Apple Silicon) runners.
+# Start it by hand after changing anything in setup/: GitHub > Actions > setup-test > Run workflow.
+# (Manual only: macOS minutes count 10x against the free quota of a private repo.)
+name: setup-test
+
+on:
+  workflow_dispatch:
+    inputs:
+      os:
+        description: Which machines to test
+        type: choice
+        options: [both, macos-latest, windows-latest]
+        default: both
+
+permissions:
+  contents: read
+
+jobs:
+  setup:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: ${{ fromJSON(inputs.os == 'both' && '["macos-latest", "windows-latest"]' || format('["{0}"]', inputs.os)) }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"   # the oldest Python kit.py promises to run on
+
+      - name: Install plan (dry run)
+        run: python setup/kit.py install --dry-run --yes --ci
+
+      - name: Mac plan from any runner
+        run: python setup/kit.py install --dry-run --yes --ci --as-platform darwin
+
+      - name: Doctor (report only)
+        run: python setup/kit.py doctor --ci
+
+      - name: New channel into a temp home
+        shell: bash
+        run: |
+          export SHORTS_HOME="$RUNNER_TEMP/home"
+          mkdir -p "$SHORTS_HOME"
+          python setup/kit.py new-channel "Test Channel" --slug test
+          test -f "$SHORTS_HOME/Test Channel/CLAUDE.md"
+          ! grep -R "{{NAME}}" "$SHORTS_HOME/Test Channel" --include=*.md --include=*.json
+
+      - name: Tools start (stdlib ones)
+        run: |
+          python -I tools/safe_run.py --min-start-gb 0.5 --kill-below-gb 0.1 -- python -c "print(1)"
+          python -I tools/render_chunks.py --help
+          python -I tools/stills.py --help

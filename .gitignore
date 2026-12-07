@@ -1,0 +1,49 @@
+# Machine-local: every machine writes its own (setup/kit.py local-md)
+claude/skills/*/LOCAL.md
+claude/skills/*/LOCAL.md.bak-*
+
+# Node / Remotion (npm ci recreates them from package-lock.json)
+node_modules/
+out/
+build/
+build2/
+.remotion/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*-venv/
+_shorts-ai/
+
+# Renders and media: never in git, except the vendored SFX packs and tiny test fixtures
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+renders/
+!claude/skills/sound-effects/sfx/**
+!**/fixtures/**
+!tools/test/**
+
+# OS and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# Secrets never live in this repo (see setup/secrets)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+.credentials.json
+credentials*.json
+secrets.json
+
+# Scratch and release builds
+/_scratch/
+/dist/

@@ -1,0 +1,167 @@
+{
+  "_doc": "Single source of truth for setup/kit.py: tool pins, venvs, models, fonts, Remotion, Premiere, plugins, MCP servers, connectors, env names, secrets. Change a pin here, never in kit.py.",
+  "kit": {
+    "name": "shorts-kit",
+    "assets_tag": "assets-v1"
+  },
+  "python": {
+    "min": [3, 11],
+    "venv_version": "3.13",
+    "brew": "python@3.13",
+    "winget": "Python.Python.3.13"
+  },
+  "brew": ["git", "gh", "python@3.13", "node@22", "uv", "ffmpeg"],
+  "winget": {
+    "git": "Git.Git",
+    "gh": "GitHub.cli",
+    "node": "OpenJS.NodeJS.LTS",
+    "uv": "astral-sh.uv",
+    "ffmpeg": "Gyan.FFmpeg"
+  },
+  "node_min_major": 22,
+  "node_engines": "^20.19 || ^22.13 || >=24 (Remotion 4.0.547)",
+  "claude_install": {
+    "posix": "curl -fsSL https://claude.ai/install.sh | bash",
+    "windows": "irm https://claude.ai/install.ps1 | iex"
+  },
+  "venvs": {
+    "whisper": {
+      "requirements": {"nvidia": "whisper-cuda.txt", "default": "whisper-cpu.txt"},
+      "uv_args_nvidia": ["--index-strategy", "unsafe-best-match"],
+      "imports": "faster_whisper, ctranslate2",
+      "required": true,
+      "used_by": "transcribe.py, words_ts.py",
+      "why": "faster-whisper only. CUDA (torch cu128 wheels) on Windows with an NVIDIA GPU, CPU int8 elsewhere. whisperx/pyannote are never installed."
+    },
+    "audio": {
+      "requirements": {"default": "audio.txt"},
+      "imports": "numpy, soundfile, librosa, scipy, PIL",
+      "required": true,
+      "used_by": "sfx_stem.py, mix_qa.py, voice_qa.py, voice_edit.py, review_kit.py, tile.py, stills.py"
+    },
+    "tts": {
+      "requirements": {"default": "tts.txt"},
+      "imports": "kokoro_onnx, onnxruntime",
+      "required": false,
+      "used_by": "tts_kokoro (Kokoro voice for coding shorts)"
+    }
+  },
+  "models": {
+    "kokoro": {
+      "optional": true,
+      "dest": "{AI}/models/kokoro",
+      "files": {
+        "kokoro-v1.0.onnx": {
+          "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx",
+          "bytes": 325532387,
+          "sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5"
+        },
+        "voices-v1.0.bin": {
+          "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+          "bytes": 28214398,
+          "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+        }
+      },
+      "why": "URL from the inventory's 'verify' note: the sha256 check refuses anything else."
+    },
+    "whisper": {
+      "optional": true,
+      "name": "large-v3-turbo",
+      "hf_repo": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+      "size": "1.6 GB",
+      "why": "Pre-pull into the Hugging Face cache; transcribe.py also downloads it on first use."
+    }
+  },
+  "remotion": {
+    "version": "4.0.547",
+    "template": "template/remotion",
+    "why": "npm ci once in the template warms the npm cache; each channel's remotion/ then installs fast. Bump with the remotion-upgrade skill and a new package-lock."
+  },
+  "fonts": {
+    "_doc": "Installed per user (no admin) so Premiere and offline renders see them. 'file' = in assets/fonts of the kit; 'pending' = not vendored yet (OFL, add the TTF and its OFL text, then set file).",
+    "dir": "assets/fonts",
+    "list": [
+      {"family": "Geist", "file": "Geist[wght].ttf", "licence": "OFL-1.1"},
+      {"family": "Geist Mono", "file": "GeistMono[wght].ttf", "licence": "OFL-1.1"},
+      {"family": "Unbounded", "file": "Unbounded[wght].ttf", "licence": "OFL-1.1"},
+      {"family": "Inter", "pending": "https://github.com/rsms/inter (InterVariable.ttf)", "licence": "OFL-1.1"},
+      {"family": "Instrument Serif", "pending": "https://fonts.google.com/specimen/Instrument+Serif", "licence": "OFL-1.1"},
+      {"family": "Montserrat", "pending": "https://fonts.google.com/specimen/Montserrat", "licence": "OFL-1.1"},
+      {"family": "JetBrains Mono", "pending": "https://github.com/JetBrains/JetBrainsMono", "licence": "OFL-1.1"},
+      {"family": "Space Grotesk", "pending": "https://fonts.google.com/specimen/Space+Grotesk", "licence": "OFL-1.1"}
+    ]
+  },
+  "premiere": {
+    "package": "premiere-pro-mcp",
+    "version": "1.31.0",
+    "repo": "leancoderkavy/premiere-pro-mcp",
+    "bridge_folder": "MCPBridgeCEP",
+    "csxs_versions": [9, 10, 11, 12],
+    "why": "ONE pin for the MCP server and the CEP bridge (the PC had server 1.31.0 with bridge 1.25.0). On a bump, the premiere step reinstalls the bridge; the doctor FAILs on a mismatch."
+  },
+  "plugins": [
+    {
+      "id": "ponytail@ponytail",
+      "marketplace": "DietrichGebert/ponytail",
+      "marketplace_name": "ponytail",
+      "source": "cli",
+      "why": "always-on workflow (smallest complete change)"
+    },
+    {
+      "id": "superpowers@superpowers-marketplace",
+      "marketplace": "obra/superpowers-marketplace",
+      "marketplace_name": "superpowers-marketplace",
+      "source": "account",
+      "why": "comes with the Claude account in the app; CLI install only with --with-optional (id to confirm on first use)"
+    },
+    {
+      "id": "frontend-design@claude-plugins-official",
+      "marketplace": "anthropics/claude-plugins-official",
+      "marketplace_name": "claude-plugins-official",
+      "source": "account",
+      "why": "comes with the Claude account in the app; CLI install only with --with-optional (id to confirm on first use)"
+    }
+  ],
+  "mcp": {
+    "premiere-pro": {
+      "needs": "premiere",
+      "windows": {"command": "npx", "args": ["-y", "premiere-pro-mcp@{premiere}"]},
+      "darwin": {"command": "{npx}", "args": ["-y", "premiere-pro-mcp@{premiere}"]},
+      "why": "User scope, so every channel folder gets it. Windows: bare npx is the proven form on the PC; if the app cannot spawn it, use command cmd with args /c npx ... Mac: absolute npx path (GUI apps lack the shell PATH)."
+    },
+    "ffmpeg-skill": {
+      "optional": true,
+      "windows": {"command": "python", "args": ["{KIT}/claude/skills/ffmpeg-skill/mcp/server.py"]},
+      "darwin": {"command": "{python3}", "args": ["{KIT}/claude/skills/ffmpeg-skill/mcp/server.py"]},
+      "why": "Optional: the skill runs its scripts directly; the MCP is only for clients that want tools. --with-optional."
+    }
+  },
+  "not_ours": {
+    "blender": "roblox-gamekit (never registered twice)",
+    "Roblox_Studio": "roblox-gamekit",
+    "omniroute": "roblox-gamekit (optional)"
+  },
+  "connectors": [
+    {"name": "ElevenLabs", "required": true, "for": "voice takes, SFX, voice design (or tools/el_tts.py with ELEVENLABS_API_KEY)"},
+    {"name": "Buffer", "required": true, "for": "scheduling YouTube Shorts and Instagram Reels"},
+    {"name": "Higgsfield", "required": true, "for": "image and video generation, SFX search"},
+    {"name": "Canva", "required": false, "for": "covers (optional)"},
+    {"name": "Google Drive", "required": false, "for": "sharing files (optional)"}
+  ],
+  "env": {
+    "SHORTS_KIT": "where this kit is cloned",
+    "SHORTS_HOME": "the channels folder (one subfolder per channel, each its own git repo)",
+    "SHORTS_AI_HOME": "machine-local: venvs, models, caches (never in git, never a channel)"
+  },
+  "secrets": {
+    "ELEVENLABS_API_KEY": {"level": "recommended", "why": "tools/el_tts.py (direct ElevenLabs takes with a fixed seed); the connector covers chat use"},
+    "SMITHSONIAN_API_KEY": {"level": "optional", "why": "asset_hunt.py: Smithsonian Open Access (CC0) images"},
+    "PEXELS_API_KEY": {"level": "optional", "why": "asset_hunt.py: Pexels photos and videos"},
+    "PIXABAY_API_KEY": {"level": "optional", "why": "asset_hunt.py: Pixabay images, video, music, SFX"},
+    "FREESOUND_API_KEY": {"level": "optional", "why": "asset_hunt.py: Freesound SFX (check each sound's licence)"},
+    "HF_TOKEN": {"level": "optional", "why": "gated Hugging Face models only (faster-whisper turbo needs none); shared with roblox-gamekit"}
+  },
+  "keychain_service_prefix": "shorts-kit.",
+  "keychain_also_read": ["roblox-gamekit."],
+  "assets": {}
+}
