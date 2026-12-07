@@ -1,6 +1,6 @@
 # Backlog: planned changes to the kit
 
-- Test earshot (pinned commit) for SFX measurement and generation, after the owner OKs the install (research/05 §2.2).
+- earshot is installed (measure only). Try `earshot measure` on the next short's SFX picks; decide after 3 shorts whether the `listen` extra (~1.1 GB) is worth asking for.
 - Prove a slim whisper venv on Windows (cublas/cudnn wheels instead of torch cu128) before switching (research/07 §2.16).
 - First Mac run: verify Kokoro arm64, WebGL/three.js renders, the Premiere bridge, fonts.
 - Re-rank hook types and caption systems from the experiment log after 20 posts.

@@ -92,9 +92,10 @@ riser, a data texture, room tone. A sound joins the palette only after the owner
 | Sounds synthesized in code (sine beeps, hums) | - | **Never** for anything the owner hears; the owner called them cheap. |
 
 Two repos, audited read-only (research/05 §2.2):
-- **earshot**: SAFE; **optional, only after the owner OKs the install** (own venv, pinned commit, the GitHub
-  package; the PyPI name `earshot` is a different project). Use its model-free `measure` and, at most, `match` as a
-  second opinion. Never its synthesized sounds for hero moments.
+- **earshot**: installed 2026-12-07 (owner OK) in its own venv `$SHORTS_AI_HOME/venvs/earshot`, pinned v1.0.0,
+  `[measure]` only. Run with `EARSHOT_OFFLINE=1`: `earshot measure FILE` gives length, peak, LUFS, attack and
+  decay, which is the fast tail check before a file goes in the cue list. `describe`/`match` need the `listen`
+  extra (~1.1 GB model download): not installed, ask first. Never use its synthesized sounds for hero moments.
 - **sfxwright**: SAFE; **skip the install**. Its three ideas are already here: a cue list with provenance
   (`sounds.json`), an A/V sync check in ms (`mix_qa`), and a "ship" gate that blocks unknown licences
   (`assets-licence.md` must name every file's source and licence before posting).
